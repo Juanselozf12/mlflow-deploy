@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/LENOVO/OneDrive%20-%20universidadean.edu.co/Documentos/MAESTR%C3%8DA%20CIENCIA%20DE%20DATOS/MLOps%20y%20Anal%C3%ADtica%20en%20la%20Nube/mlflow-deploy/TallerMlopsFinal/mlruns/631533780202995142/3299358776004e20b74ff679e926c72e/artifacts
+end_time: 1761410931915
+entry_point_name: ''
+experiment_id: '631533780202995142'
+lifecycle_stage: active
+run_id: 3299358776004e20b74ff679e926c72e
+run_name: logreg-breast_cancer
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761410918076
+status: 3
+tags: []
+user_id: LENOVO

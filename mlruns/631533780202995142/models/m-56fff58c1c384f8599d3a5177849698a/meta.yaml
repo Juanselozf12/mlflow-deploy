@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/LENOVO/OneDrive%20-%20universidadean.edu.co/Documentos/MAESTR%C3%8DA%20CIENCIA%20DE%20DATOS/MLOps%20y%20Anal%C3%ADtica%20en%20la%20Nube/mlflow-deploy/TallerMlopsFinal/mlruns/631533780202995142/models/m-56fff58c1c384f8599d3a5177849698a/artifacts
+creation_timestamp: 1761410920116
+experiment_id: '631533780202995142'
+last_updated_timestamp: 1761410931882
+model_id: m-56fff58c1c384f8599d3a5177849698a
+model_type: null
+name: model
+source_run_id: 3299358776004e20b74ff679e926c72e
+status: 2
+status_message: null
